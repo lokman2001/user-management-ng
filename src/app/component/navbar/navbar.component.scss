@@ -1,0 +1,26 @@
+nav {
+  margin: 8px;
+  display: block;
+
+  ul {
+    padding: 4px;
+    margin: 0;
+    display: flex;
+    gap: 12px;
+    li {
+      margin: 4px 0;
+      border-radius: 4px;
+      padding: 4px 8px;
+      border: 1px solid gray;
+      list-style: none;
+      &:hover {
+        background: rgb(238, 238, 238);
+        color: rgb(255, 255, 255);
+      }
+      a {
+        text-decoration: none;
+        color: gray;
+      }
+    }
+  }
+}
